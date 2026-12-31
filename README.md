@@ -6,6 +6,8 @@ Indonesian tax, in plain sentences. Describe your situation, get the figure, the
 
 ![taxx demo](promo.gif)
 
+**[Live demo](https://taxx-ecru.vercel.app)**
+
 ## Features
 
 - Ask in everyday language; amounts and status are picked up automatically
